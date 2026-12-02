@@ -1,0 +1,7 @@
+Flask
+mysql-connector-python
+python-dotenv
+requests
+scikit-learn
+joblib
+Pillow

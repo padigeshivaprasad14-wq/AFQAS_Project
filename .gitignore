@@ -1,0 +1,18 @@
+# Virtual environment
+myenv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded files
+uploads/*
+
+# Model files (if large)
+*.h5
+*.keras

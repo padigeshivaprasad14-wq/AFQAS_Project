@@ -1,0 +1,1 @@
+Place a trained TensorFlow/Keras model named crop_disease_model.keras here, plus class_names.txt (one label per line in exact model-output order). The app does not fabricate predictions when the model is absent. Train and test with properly labelled data; confidence is not proof of diagnosis.
